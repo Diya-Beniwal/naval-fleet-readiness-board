@@ -1,0 +1,14 @@
+
+name: naval-readiness
+
+channels:
+  - defaults
+
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - matplotlib
+  - plotly
+  - jupyter
+  - openpyxl
